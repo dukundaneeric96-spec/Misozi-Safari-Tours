@@ -1,0 +1,168 @@
+/* style.css */
+* { 
+    text-decoration: none;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 15px;
+}
+
+body {
+    font-family: Tahoma, Geneva, Verdana, sans-serif;
+    background-color: white;
+    color:black;
+    line-height: 1.6;
+}
+
+/* --- Layout Grid (Satisfies Home Page Structure Requirement) --- */
+.container {
+    display: grid;
+    grid-template-columns: 250px 1fr 250px;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas: 
+        "header header header"
+        "nav nav nav"
+        "left main right"
+        "footer footer footer";
+    min-height: 100vh;
+}
+
+/* For pages without sidebars */
+.container-simple {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas: 
+        "header"
+        "nav"
+        "main"
+        "footer";
+    min-height: 100vh;
+}
+
+/* --- Header & Navigation --- */
+header {
+    grid-area: header;
+    background: darkgreen;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+nav {
+    grid-area: nav;
+    background: darkorange; /* Warm, attractive accent color */
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: palegreen;
+}
+
+/* --- Content Areas --- */
+.left-sidebar {
+    grid-area: left;
+    background: lightblue;
+    padding: 20px;
+    border-right: 1px solid black;
+}
+
+.main-content {
+    grid-area: main;
+    background: white;
+    padding: 30px;
+}
+
+.right-sidebar {
+    grid-area: right;
+    background: lightblue;
+    padding: 20px;
+    border-left: 1px solid black;
+}
+
+/* --- Footer --- */
+footer {
+    grid-area: footer;
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+}
+
+/* --- HTML Element Styling (Tables, Forms, Lists) --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+table, th, td {
+    border: 1px solid #bdc3c7;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #34495e;
+    color: white;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+input[type="text"], input[type="email"], input[type="password"], textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background: #e67e22;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 1em;
+    border-radius: 4px;
+}
+
+button:hover {
+    background: #d35400;
+}
+
+.gallery-grid {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.gallery-grid img {
+    width: 30%;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+ul, ol {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
