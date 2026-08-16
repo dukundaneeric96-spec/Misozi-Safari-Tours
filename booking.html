@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register  Misozi Safari Tours</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container-simple">
+        <header><h1>Client Portal</h1></header>
+        <nav>
+            <a href="index.html">Home</a> 			
+			<a href="destination.html">destination</a> 
+			<a href="gallery.html">Gallery</a> 
+			<a href="blog.html">Blog</a> 
+			<a href="faq.html">FAQ</a>
+			<a href="aboutUs.html">aboutUs</a> 
+			<a href="contact.html">Contact</a> 
+			<a href="login.html">Login</a>
+			<a href="register.html">Register</a>
+			<a href="booking.html">Book Now</a>
+        </nav>
+        <main class="main-content">
+		<h2>BOOKING FORM</h2>
+    <form action="/submit-booking" method="POST" class="booking-form" style="background-color:beige;color:blue;">
+        <h3>Book Your favorite place</h3>
+    
+       <div class="form-field">
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br>
+       </div>
+
+       <div class="form-field">
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" required><br>
+       </div>
+
+       <div class="form-field">
+        <label for="safari-type">Select Safari:</label><br>
+        <select id="safari-type" name="safari-type"><br>
+            <option value="wildlife">Wildlife Safari</option>
+            <option value="gorilla">Gorilla Trekking</option>
+            <option value="cultural">Cultural Tour</option>
+        </select>
+       </div>
+
+       <div class="form-field">
+        <label for="travel-date">Preferred Start Date:</label><br>
+        <input type="date" id="travel-date" name="travel-date" required><br>
+       </div>
+
+       <div class="form-field">
+        <label for="guests">Number of Travelers:</label><br>
+        <input type="number" id="guests" name="guests" min="1" max="10"><br>
+       </div>
+
+       <div class="form-field">
+        <label for="requests">Special Requests / Dietary Needs:</label><br>
+        <textarea id="requests" name="requests"></textarea><br>
+       </div>
+
+    <button type="submit">Submit Booking Request</button><br>
+   </form>			
+        
+        </main>
+        <footer><p>&copy; 2026 Misozi Safari Tours</p></footer>
+    </div>
+</body>
+</html>
